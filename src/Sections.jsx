@@ -1,3 +1,6 @@
+import { Link } from "react-router-dom"
+import UseEffect from "./UseEffect"
+
 const Sections = () => {
     return (
         <>
@@ -8,7 +11,7 @@ const Sections = () => {
                     <div class="row align-items-center g-5">
                         <div class="col-lg-6 text-center text-lg-start">
                             <h1 class="display-3 text-white animated slideInLeft">Enjoy Our<br />Delicious Meal</h1>
-                            <p class="text-white animated slideInLeft mb-4 pb-2">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                            <p class="text-white animated slideInLeft mb-4 pb-2">Experience fresh flavors, authentic recipes, and unforgettable dining all served with passion and care. From classic favorites to chef-inspired specialties, every dish is made to delight your taste buds.</p>
                             <a href="" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Book A Table</a>
                         </div>
                         <div class="col-lg-6 text-center text-lg-end overflow-hidden">
@@ -29,7 +32,7 @@ const Sections = () => {
                                 <div className="p-4">
                                     <i className="fa fa-3x fa-user-tie text-primary mb-4"></i>
                                     <h5>Master Chefs</h5>
-                                    <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                    <p>Our experienced chefs bring years of culinary expertise, blending tradition with creativity to deliver exceptional taste in every bite.</p>
                                 </div>
                             </div>
                         </div>
@@ -38,7 +41,7 @@ const Sections = () => {
                                 <div className="p-4">
                                     <i className="fa fa-3x fa-utensils text-primary mb-4"></i>
                                     <h5>Quality Food</h5>
-                                    <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                    <p>We use only fresh, high-quality ingredients to ensure every meal is flavorful, healthy, and  prepared.</p>
                                 </div>
                             </div>
                         </div>
@@ -47,7 +50,7 @@ const Sections = () => {
                                 <div className="p-4">
                                     <i className="fa fa-3x fa-cart-plus text-primary mb-4"></i>
                                     <h5>Online Order</h5>
-                                    <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                    <p>Order your favorite dishes online and enjoy quick, hassle-free service perfect for dine-in, takeaway, or delivery.</p>
                                 </div>
                             </div>
                         </div>
@@ -56,7 +59,7 @@ const Sections = () => {
                                 <div className="p-4">
                                     <i className="fa fa-3x fa-headset text-primary mb-4"></i>
                                     <h5>24/7 Service</h5>
-                                    <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                    <p>Whether it’s a late-night craving or an early meal, we’re always here to serve you with the same quality and care.</p>
                                 </div>
                             </div>
                         </div>
@@ -93,9 +96,9 @@ const Sections = () => {
                         </div>
                         <div className="col-lg-6">
                             <h5 className="section-title ff-secondary text-start text-primary fw-normal">About Us</h5>
-                            <h1 className="mb-4">Welcome to <i className="fa fa-utensils text-primary me-2"></i>Restoran</h1>
-                            <p className="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos erat ipsum et lorem et sit, sed stet lorem sit.</p>
-                            <p className="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                            <h1 className="mb-4">Welcome to <i className="fa fa-utensils text-primary me-2"></i>SpicyStory</h1>
+                            <p className="mb-4">At Restoran, we believe great food brings people together. Since our beginning, we’ve focused on creating memorable dining experiences through delicious food, warm hospitality, and a welcoming atmosphere.</p>
+                            <p className="mb-4">Our menu is inspired by both traditional and modern cuisine, carefully crafted to satisfy every palate. From casual meals to special occasions, Restoran is the perfect place to enjoy great food and great company.</p>
                             <div className="row g-4 mb-4">
                                 <div className="col-sm-6">
                                     <div className="d-flex align-items-center border-start border-5 border-primary px-3">
@@ -116,7 +119,7 @@ const Sections = () => {
                                     </div>
                                 </div>
                             </div>
-                            <a className="btn btn-primary py-3 px-5 mt-2" href="">Read More</a>
+                            <Link className="btn btn-primary py-3 px-5 mt-2" to='/about'>Read More</Link>
                         </div>
                     </div>
                 </div>
@@ -169,70 +172,10 @@ const Sections = () => {
                                             <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-1.jpg" alt="" style={{ width: "80px" }} />
                                             <div className="w-100 d-flex flex-column text-start ps-4">
                                                 <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
+                                                    <span>Classic Beef Burger </span>
+                                                    <span className="text-primary">$15.99</span>
                                                 </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="col-lg-6">
-                                        <div className="d-flex align-items-center">
-                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-2.jpg" alt="" style={{ width: "80px" }} />
-                                            <div className="w-100 d-flex flex-column text-start ps-4">
-                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
-                                                </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="col-lg-6">
-                                        <div className="d-flex align-items-center">
-                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-3.jpg" alt="" style={{ width: "80px" }} />
-                                            <div className="w-100 d-flex flex-column text-start ps-4">
-                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
-                                                </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="col-lg-6">
-                                        <div className="d-flex align-items-center">
-                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-4.jpg" alt="" style={{ width: "80px" }} />
-                                            <div className="w-100 d-flex flex-column text-start ps-4">
-                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
-                                                </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="col-lg-6">
-                                        <div className="d-flex align-items-center">
-                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-5.jpg" alt="" style={{ width: "80px" }} />
-                                            <div className="w-100 d-flex flex-column text-start ps-4">
-                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
-                                                </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="col-lg-6">
-                                        <div className="d-flex align-items-center">
-                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-6.jpg" alt="" style={{ width: "80px" }} />
-                                            <div className="w-100 d-flex flex-column text-start ps-4">
-                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
-                                                </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
+                                                <small className="fst-italic">Juicy grilled beef patty topped with cheddar cheese, fresh lettuce, tomato, and our signature house sauce, served with crispy fries.</small>
                                             </div>
                                         </div>
                                     </div>
@@ -241,10 +184,46 @@ const Sections = () => {
                                             <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-7.jpg" alt="" style={{ width: "80px" }} />
                                             <div className="w-100 d-flex flex-column text-start ps-4">
                                                 <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
+                                                    <span>Margherita Pizza</span>
+                                                    <span className="text-primary">$12</span>
                                                 </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
+                                                <small className="fst-italic">Stone-baked pizza topped with fresh mozzarella, basil leaves, and rich tomato sauce on a thin, crispy crust.</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-6">
+                                        <div className="d-flex align-items-center">
+                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-5.jpg" alt="" style={{ width: "80px" }} />
+                                            <div className="w-100 d-flex flex-column text-start ps-4">
+                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
+                                                    <span>Creamy Alfredo Pasta</span>
+                                                    <span className="text-primary">$13.5</span>
+                                                </h5>
+                                                <small className="fst-italic">Penne pasta tossed in a smooth garlic parmesan sauce, finished with fresh herbs and grated cheese.</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-6">
+                                        <div className="d-flex align-items-center">
+                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-6.jpg" alt="" style={{ width: "80px" }} />
+                                            <div className="w-100 d-flex flex-column text-start ps-4">
+                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
+                                                    <span>Grilled Chicken Plate</span>
+                                                    <span className="text-primary">$16.65</span>
+                                                </h5>
+                                                <small className="fst-italic">Tender grilled chicken breast marinated in herbs and spices, served with seasonal vegetables and mashed potatoes.</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-6">
+                                        <div className="d-flex align-items-center">
+                                            <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-2.jpg" alt="" style={{ width: "80px" }} />
+                                            <div className="w-100 d-flex flex-column text-start ps-4">
+                                                <h5 className="d-flex justify-content-between border-bottom pb-2">
+                                                    <span>Grilled Salmon</span>
+                                                    <span className="text-primary">$19.50</span>
+                                                </h5>
+                                                <small className="fst-italic">Fresh salmon fillet grilled to perfection, served with lemon butter sauce and sautéed vegetables.</small>
                                             </div>
                                         </div>
                                     </div>
@@ -253,10 +232,10 @@ const Sections = () => {
                                             <img className="flex-shrink-0 img-fluid rounded" src="assets/img/menu-8.jpg" alt="" style={{ width: "80px" }} />
                                             <div className="w-100 d-flex flex-column text-start ps-4">
                                                 <h5 className="d-flex justify-content-between border-bottom pb-2">
-                                                    <span>Chicken Burger</span>
-                                                    <span className="text-primary">$115</span>
+                                                    <span>Steak with Pepper Sauce</span>
+                                                    <span className="text-primary">$22.95</span>
                                                 </h5>
-                                                <small className="fst-italic">Ipsum ipsum clita erat amet dolor justo diam</small>
+                                                <small className="fst-italic">Perfectly grilled beef steak served with creamy peppercorn sauce and roasted potatoes.</small>
                                             </div>
                                         </div>
                                     </div>
@@ -482,8 +461,8 @@ const Sections = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-1.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Michael Anderson</h5>
+                                <small>Head Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -496,8 +475,8 @@ const Sections = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-2.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Isabella Rossi</h5>
+                                <small>Pastry Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -510,8 +489,8 @@ const Sections = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-3.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Daniel Carter</h5>
+                                <small>Sous Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -524,8 +503,8 @@ const Sections = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-4.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Emily Johnson</h5>
+                                <small>Grill & BBQ Specialist</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -538,62 +517,66 @@ const Sections = () => {
             </div>
             {/* Team Section */}
 
-
+            <UseEffect />
             {/* Testimonial */}
             <div className="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
                 <div className="container">
                     <div className="text-center">
                         <h5 className="section-title ff-secondary text-center text-primary fw-normal">Testimonial</h5>
-                        <h1 className="mb-5">Our Clients Say!!!</h1>
+                        <h1 className="mb-5">What Our Guests Say</h1>
                     </div>
                     <div className="owl-carousel testimonial-carousel">
                         <div className="testimonial-item bg-transparent border rounded p-4">
                             <i className="fa fa-quote-left fa-2x text-primary mb-3"></i>
-                            <p>Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                            <p>The food was exceptional and the atmosphere was warm and welcoming. Every dish was full of flavor and beautifully presented.</p>
                             <div className="d-flex align-items-center">
                                 <img className="img-fluid flex-shrink-0 rounded-circle" src="assets/img/testimonial-1.jpg" style={{ width: "50px", height: "50px" }} />
                                 <div className="ps-3">
-                                    <h5 className="mb-1">Client Name</h5>
-                                    <small>Profession</small>
+                                    <h5 className="mb-1">John Miller</h5>
+                                    <small>Food Blogger</small>
                                 </div>
                             </div>
                         </div>
+
                         <div className="testimonial-item bg-transparent border rounded p-4">
                             <i className="fa fa-quote-left fa-2x text-primary mb-3"></i>
-                            <p>Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                            <p>A wonderful dining experience from start to finish. Friendly staff, great service, and delicious meals.</p>
                             <div className="d-flex align-items-center">
                                 <img className="img-fluid flex-shrink-0 rounded-circle" src="assets/img/testimonial-2.jpg" style={{ width: "50px", height: "50px" }} />
                                 <div className="ps-3">
-                                    <h5 className="mb-1">Client Name</h5>
-                                    <small>Profession</small>
+                                    <h5 className="mb-1">Sophia Williams</h5>
+                                    <small>Marketing Consultant</small>
                                 </div>
                             </div>
                         </div>
+
                         <div className="testimonial-item bg-transparent border rounded p-4">
                             <i className="fa fa-quote-left fa-2x text-primary mb-3"></i>
-                            <p>Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                            <p>The quality of food and attention to detail really stood out. Perfect place for family dinners and special occasions.</p>
                             <div className="d-flex align-items-center">
                                 <img className="img-fluid flex-shrink-0 rounded-circle" src="assets/img/testimonial-3.jpg" style={{ width: "50px", height: "50px" }} />
                                 <div className="ps-3">
-                                    <h5 className="mb-1">Client Name</h5>
-                                    <small>Profession</small>
+                                    <h5 className="mb-1">Matthew Brown</h5>
+                                    <small>Business Owner</small>
                                 </div>
                             </div>
                         </div>
+
                         <div className="testimonial-item bg-transparent border rounded p-4">
                             <i className="fa fa-quote-left fa-2x text-primary mb-3"></i>
-                            <p>Dolor et eos labore, stet justo sed est sed. Diam sed sed dolor stet amet eirmod eos labore diam</p>
+                            <p>Fantastic service and incredible flavors. You can tell the chefs truly care about quality and customer satisfaction.</p>
                             <div className="d-flex align-items-center">
                                 <img className="img-fluid flex-shrink-0 rounded-circle" src="assets/img/testimonial-4.jpg" style={{ width: "50px", height: "50px" }} />
                                 <div className="ps-3">
-                                    <h5 className="mb-1">Client Name</h5>
-                                    <small>Profession</small>
+                                    <h5 className="mb-1">Olivia Davis</h5>
+                                    <small>Travel Enthusiast</small>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+
             {/* Testimonial */}
 
         </>

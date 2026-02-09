@@ -1,11 +1,6 @@
-import Footer from "./Footer"
-import Header from "./Header"
-
 const About = () => {
     return (
         <>
-            <Header />
-
             {/* Banner Section */}
             <div class="container-xxl py-5 bg-dark hero-header mb-5">
                 <div class="container text-center my-5 pt-5 pb-4">
@@ -41,9 +36,9 @@ const About = () => {
                         </div>
                         <div className="col-lg-6">
                             <h5 className="section-title ff-secondary text-start text-primary fw-normal">About Us</h5>
-                            <h1 className="mb-4">Welcome to <i className="fa fa-utensils text-primary me-2"></i>Restoran</h1>
-                            <p className="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos erat ipsum et lorem et sit, sed stet lorem sit.</p>
-                            <p className="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                            <h1 className="mb-4">Welcome to <i className="fa fa-utensils text-primary me-2"></i>SpicyStory</h1>
+                            <p className="mb-4">At Restoran, we believe great food brings people together. Since our beginning, we’ve focused on creating memorable dining experiences through delicious food, warm hospitality, and a welcoming atmosphere.</p>
+                            <p className="mb-4">Our menu is inspired by both traditional and modern cuisine, carefully crafted to satisfy every palate. From casual meals to special occasions, Restoran is the perfect place to enjoy great food and great company.</p>
                             <div className="row g-4 mb-4">
                                 <div className="col-sm-6">
                                     <div className="d-flex align-items-center border-start border-5 border-primary px-3">
@@ -64,7 +59,7 @@ const About = () => {
                                     </div>
                                 </div>
                             </div>
-                            <a className="btn btn-primary py-3 px-5 mt-2" href="">Read More</a>
+                            {/* <Link className="btn btn-primary py-3 px-5 mt-2" to='/about'>Read More</Link> */}
                         </div>
                     </div>
                 </div>
@@ -72,7 +67,7 @@ const About = () => {
             {/* About Section */}
 
 
-            
+
             {/* Team Section */}
             <div className="container-xxl pt-5 pb-3">
                 <div className="container">
@@ -86,8 +81,8 @@ const About = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-1.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Michael Anderson</h5>
+                                <small>Head Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -100,8 +95,8 @@ const About = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-2.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Isabella Rossi</h5>
+                                <small>Pastry Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -114,8 +109,8 @@ const About = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-3.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Daniel Carter</h5>
+                                <small>Sous Chef</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -128,8 +123,8 @@ const About = () => {
                                 <div className="rounded-circle overflow-hidden m-4">
                                     <img className="img-fluid" src="assets/img/team-4.jpg" alt="" />
                                 </div>
-                                <h5 className="mb-0">Full Name</h5>
-                                <small>Designation</small>
+                                <h5 className="mb-0">Emily Johnson</h5>
+                                <small>Grill & BBQ Specialist</small>
                                 <div className="d-flex justify-content-center mt-3">
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-facebook-f"></i></a>
                                     <a className="btn btn-square btn-primary mx-1" href=""><i className="fab fa-twitter"></i></a>
@@ -141,9 +136,6 @@ const About = () => {
                 </div>
             </div>
             {/* Team Section */}
-
-            <Footer />
-
         </>
     )
 }
